@@ -1,2 +1,3 @@
-# poolad-releases
-Poolad app files for Android
+# پولاد
+
+فایل‌های نصب اندروید. آخرین نسخه در `latest.json` نوشته شده است.

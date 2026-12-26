@@ -1,0 +1,24 @@
+@font-face{font-family:V;src:url(vazirmatn.woff2);font-display:swap}
+@font-face{font-family:V;font-weight:700;src:url(vazirmatn-bold.woff2);font-display:swap}
+@font-face{font-family:L;src:url(lalezar.woff2);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#151517;color:#f6f2ec;font:17px/1.9 V,Tahoma,sans-serif}
+a{color:#ff8a93}
+header{background:#c3202f;border-radius:0 0 36px 36px}
+header a{color:#fff}
+.w{max-width:1000px;margin:auto;padding:24px 20px}
+h1,h2{font-family:L,V,sans-serif;font-weight:400;line-height:1.4;margin:0}
+h1{font-size:clamp(38px,8vw,64px)}
+h2{font-size:28px;margin:40px 0 8px}
+h3{margin:26px 0 4px;font-size:18px}
+p{margin:6px 0;max-width:68ch}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+.top{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+.name{display:flex;align-items:center;gap:12px;font:26px L,V,sans-serif;text-decoration:none}
+.name img{border-radius:12px;display:block}
+.shots{display:flex;gap:16px;flex-wrap:wrap;margin:28px 0}
+.shots img{width:min(220px,calc(33.3% - 11px));height:auto;border-radius:20px;border:1px solid #333438}
+ul{padding-inline-start:22px;max-width:68ch}
+[lang=en]{direction:ltr;text-align:left;font-family:V,system-ui,sans-serif}
+section[lang=en]{border-top:1px solid #333438;margin-top:48px}
+footer{border-top:1px solid #333438;margin-top:48px}
